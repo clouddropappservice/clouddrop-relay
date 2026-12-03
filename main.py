@@ -91,7 +91,7 @@ app = FastAPI(title="CloudDrop Relay", lifespan=lifespan)
 # Permitir peticiones desde GitHub Pages y localhost durante desarrollo
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=["*"],
+    allow_origins=["https://clouddropappservice.github.io"],
     allow_credentials=False,
     allow_methods=["GET", "HEAD", "POST", "DELETE", "OPTIONS"],
     allow_headers=["*"],

@@ -88,7 +88,7 @@ async def lifespan(app: FastAPI):
 
 app = FastAPI(title="CloudDrop Relay", lifespan=lifespan)
 
-# Permitir peticiones desde GitHub Pages y localhost durante desarrollo
+# Permitir peticiones únicamente desde CloudDrop en GitHub Pages
 app.add_middleware(
     CORSMiddleware,
     allow_origins=["https://clouddropappservice.github.io"],
